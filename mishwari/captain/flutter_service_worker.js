@@ -43,7 +43,7 @@ const RESOURCES = {"firebase-messaging-sw.js": "eaab93cfe7eb132310f936bf204c1249
 "index.html": "93c5f3d0d6856e8ce2920e8cd33738f1",
 "/": "93c5f3d0d6856e8ce2920e8cd33738f1",
 "manifest.json": "a1ef86af54866b5d35c5faf55bb4072d",
-"main.dart.js": "db800640508c53da5b6ce685f6763850",
+"main.dart.js": "04b23ec923a59d93690284594fc4cc6c",
 "icons/Icon-192.png": "ac9a721a12bbc803b44f645561ecb1e1",
 "icons/Icon-maskable-512.png": "301a7604d45b3e739efc881eb04896ea",
 "icons/Icon-maskable-192.png": "c457ef57daa1d16f64b27b786ec2ea3c",
